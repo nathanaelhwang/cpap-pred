@@ -1,0 +1,12 @@
+# Track only the publication code and repository documentation.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/phase1_baseline_associations/
+!/phase1_baseline_associations/*.py
+!/phase2_adherence_prediction/
+!/phase2_adherence_prediction/*.py
+!/phase3_trajectory_analysis/
+!/phase3_trajectory_analysis/*.py
+!/phase3_trajectory_analysis/*.R

@@ -1,0 +1,12 @@
+duckdb
+joblib
+matplotlib
+numpy
+optuna
+pandas
+pyarrow
+scikit-learn
+scipy
+shap
+statsmodels
+xgboost
